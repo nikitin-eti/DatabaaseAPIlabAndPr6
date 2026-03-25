@@ -9,6 +9,7 @@ const useFetch = (url) => {
     const abortController = new AbortController();
 
     const fetchData = async () => {
+      // debugger; - для тестування зупинки виконання коду в DevTools
       setIsLoading(true);
       try {
         const response = await fetch(url, { signal: abortController.signal });
